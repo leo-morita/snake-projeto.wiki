@@ -1,4 +1,4 @@
-Nosso projeto é desenvolver a réplica do jogo Snake.
+Nosso projeto é um jogo Snake.
 
 - Elementos do jogo:
 Os elementos contidos neste jogo são: a cobra e as maçãs.
